@@ -3753,7 +3753,7 @@ Klíčové procesní pravidlo: **každý návrh** OZV nebo nařízení HMP musí
 
 **Mlčení = souhlas** — pokud se MČ ve lhůtě nevyjádří, má se za to, že souhlasí. Toto je výrazem **dispozitivnosti** participace — neaktivní MČ nemůže blokovat normotvorbu HMP.
 
-Pokud HMP přijme OZV bez projednání s MČ, jde o **procesní vadu**, která však sama o sobě nezakládá automatickou protiústavnost. Ústavní soud (Pl. ÚS 5/13 a další) připustil, že procesní vada v projednávání může být zhojena materiální správností předpisu, ale výrazné porušení participativních práv MČ může vést ke zrušení OZV.
+Pokud HMP přijme OZV bez projednání s MČ, jde o **procesní vadu**, která však sama o sobě nezakládá automatickou protiústavnost. Ústavní soud připustil, že procesní vada v projednávání může být zhojena materiální správností předpisu, ale výrazné porušení participativních práv MČ může vést ke zrušení OZV.
 
 Detaily projednávání jsou ve Statutu HMP (§ 17 odst. 1 písm. f) ZHMP).
 
@@ -3767,7 +3767,6 @@ Detaily projednávání jsou ve Statutu HMP (§ 17 odst. 1 písm. f) ZHMP).
 - *Komentované ustanovení:* § 46 — povinnost projednat každý návrh právního předpisu HMP s MČ; lhůta 30 dnů (výjimečně zkrácená na min. 15 dnů); mlčení MČ = souhlas; podrobnosti ve Statutu.
 - *Související ustanovení téhož zákona:* § 44 (pravomoc vydávat předpisy), § 45 (vyhlašování), § 17 odst. 1 písm. f) (Statut), § 18 (samostatná působnost MČ).
 - *Související předpisy:* zákon č. 182/1993 Sb., o Ústavním soudu (abstraktní kontrola OZV); čl. 104 Ústavy.
-- *Judikatura:* Pl. ÚS 5/13 a další — procesní vada v projednávání může být zhojena materiální správností předpisu, ale výrazné porušení participativních práv může vést ke zrušení předpisu.
 
 **4. Subsumpce.** Naplněn znak „nesplnění povinnosti projednat návrh s MČ" — návrh nebyl MČ vůbec zaslán, MČ se tedy nemohla ve lhůtě vyjádřit. Mlčení MČ (fikce souhlasu) nelze dovozovat, neboť MČ nikdy nebyla obeslána. Jde o procesní vadu; její závažnost (dotčení území MČ) je významná.
 
@@ -3777,7 +3776,7 @@ Detaily projednávání jsou ve Statutu HMP (§ 17 odst. 1 písm. f) ZHMP).
 
 #### G. Protiargumenty a rizika
 
-- *„Procesní vada bez vlivu na obsah nemůže rušit předpis."* — Neutralizace: dle Pl. ÚS 5/13 sice procesní vada může být zhojena materiální správností, ale výrazné porušení participačních práv MČ je samostatným důvodem zrušení; rozhoduje míra dotčení MČ.
+- *„Procesní vada bez vlivu na obsah nemůže rušit předpis."* — Neutralizace: procesní vada sice může být zhojena materiální správností, ale výrazné porušení participačních práv MČ je samostatným důvodem zrušení; rozhoduje míra dotčení MČ.
 - *„Mlčení MČ znamená souhlas, takže lze přijmout bez reakce."* — Neutralizace: fikce souhlasu nastupuje jen tehdy, byl-li návrh MČ řádně doručen; bez obeslání se fikce neuplatní.
 - Slabé místo: hranice mezi marginální a výraznou vadou je posuzována případ od případu; výsledek je do jisté míry nepředvídatelný.
 
