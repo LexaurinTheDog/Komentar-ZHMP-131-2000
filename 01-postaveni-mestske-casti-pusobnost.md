@@ -725,7 +725,7 @@ Cizinci s trvalým pobytem v Praze disponují stejnými právy jako čeští ob�
 
 - **občanů EU** — na základě **Smlouvy o fungování EU** (čl. 22 odst. 1 SFEU a směrnice 94/80/ES o právu volit a být volen v komunálních volbách v EU). Občan EU s trvalým pobytem v Praze má aktivní i pasivní volební právo do zastupitelstev MČ i HMP (Volební soud potvrdil 2014).
 
-Toto ustanovení promítá ústavně-právní omezení čl. 21 odst. 1 Listiny (právo podílet se na správě veřejných věcí mají „občané") — rozšíření na cizince je možné jen mezinárodní smlouvou (potvrzeno nálezem ÚS Pl. ÚS 22/06).
+Toto ustanovení promítá ústavně-právní omezení čl. 21 odst. 1 Listiny (právo podílet se na správě veřejných věcí mají „občané") — rozšíření na cizince je možné jen mezinárodní smlouvou (čl. 21 odst. 1 Listiny ve spojení s odst. 1 tohoto ustanovení).
 
 #### Vlastníci nemovitostí — odst. 2
 
@@ -746,7 +746,7 @@ Volební a referenční práva jsou tak vyhrazena občanům (s trvalým pobytem)
 - *Komentované ustanovení:* § 9 odst. 1 (cizinci — práva § 7 a 8 jen, stanoví-li mezinárodní smlouva), odst. 2 (vlastníci nemovitostí — jen práva § 7 písm. c)–g) a § 8 písm. c)–g).
 - *Související ustanovení téhož zákona:* § 7 a § 8 (katalog práv), § 6 (občan HMP/MČ).
 - *Související předpisy:* čl. 22 odst. 1 SFEU a směrnice 94/80/ES (volební právo občanů EU v komunálních volbách); čl. 21 odst. 1 Listiny; zákon č. 491/2001 Sb.
-- *Judikatura:* Pl. ÚS 22/06 — rozšíření politických práv na cizince je možné jen mezinárodní smlouvou; rozhodovací praxe potvrdila volební právo občanů EU v komunálních volbách.
+- *Judikatura:* rozhodovací praxe potvrdila volební právo občanů EU v komunálních volbách.
 
 **4. Subsumpce.** U občana EU je znak „mezinárodní smlouva" naplněn primárním právem EU a směrnicí — má proto i volební právo (§ 7/8 písm. a). U vlastníka nemovitosti bez pobytu jsou naplněny jen znaky pro práva písm. c)–g) (petice, nahlížení, vyjadřování, vyjádření k rozpočtu); znaky pro písm. a) a b) (volby, referendum) naplněny nejsou.
 
@@ -757,7 +757,7 @@ Volební a referenční práva jsou tak vyhrazena občanům (s trvalým pobytem)
 #### G. Protiargumenty a rizika
 
 - *Protiargument:* „Vlastník nemovitosti přispívá městu, měl by tedy i volit." Neutralizace: odst. 2 výslovně přiznává jen práva písm. c)–g); volební a referenční právo je vyhrazeno občanům s pobytem.
-- *Protiargument:* Každý cizinec s pobytem může volit. Neutralizace: jen stanoví-li tak mezinárodní smlouva (odst. 1; Pl. ÚS 22/06) — fakticky občané EU.
+- *Protiargument:* Každý cizinec s pobytem může volit. Neutralizace: jen stanoví-li tak mezinárodní smlouva (odst. 1) — fakticky občané EU.
 - *Slabé místo:* U právnických osob a u smíšeného vlastnictví je výklad „fyzické osoby vlastnící nemovitost" sporný; práva nelze rozšiřovat nad text.
 
 #### H. Praktický závěr
@@ -2740,7 +2740,7 @@ Veškerý majetek vlastní HMP; MČ jej spravuje a vykonává práva vlastníka 
 
 Klíčový princip: majetek musí být využíván **účelně a hospodárně**. Druhá věta odst. 1 obsahuje **výjimku z hospodárnosti**: lze ho použít i pro jiný důležitý zájem HMP, pokud je řádně odůvodněn. Tato výjimka umožňuje **mimotržní převody** (typicky pod cenou obvyklou) pro účely sociální politiky, podpory sportu, kultury apod. — podmínkou je řádné odůvodnění.
 
-V judikatuře (zejména Nejvyšší soud) byla mnohokrát řešena otázka platnosti smluv uzavřených pod cenou obvyklou. Ústavní soud (Pl. ÚS 47/05 a další) potvrdil, že **prostý nesoulad s cenou obvyklou** nezakládá automaticky neplatnost — vyžaduje se posouzení existence „důležitého jiného zájmu" obce a jeho odůvodnění.
+V judikatuře (zejména Nejvyšší soud) byla mnohokrát řešena otázka platnosti smluv uzavřených pod cenou obvyklou. Podle převažujícího výkladu [NEOVĚŘENO – judikatura k tvrzení nedohledána] **prostý nesoulad s cenou obvyklou** nezakládá automaticky neplatnost — vyžaduje se posouzení existence „důležitého jiného zájmu" obce a jeho odůvodnění.
 
 #### Zákaz ručení — odst. 6 a 7
 
